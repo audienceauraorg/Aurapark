@@ -224,12 +224,12 @@ export function TripSchedulerModal({ isOpen, onClose, bus, onSuccess }: TripSche
                     {step === 1 && (
                         <div className="space-y-6 animate-slide-in">
                             <div>
-                                <h3 className="text-lg font-black text-neutral-900 mb-4">Select Main Route</h3>
+                                <h3 className=\"text-lg font-black text-neutral-900 dark:text-neutral-100 mb-4\">Select Main Route</h3>
 
                                 {/* Manual Route Creation */}
                                 <div className={`p-6 rounded-2xl border-2 transition-all mb-6 ${formData.autoCreateRoute
-                                    ? 'bg-primary-50 border-primary-500 ring-4 ring-primary-100'
-                                    : 'bg-white border-neutral-200 hover:border-primary-200'
+                                    ? 'bg-primary-50 dark:bg-primary-950/20 border-primary-500 dark:border-primary-900/60 ring-4 ring-primary-100 dark:ring-primary-900/40'
+                                    : 'bg-white dark:bg-neutral-800 border-neutral-200 dark:border-neutral-700 hover:border-primary-200 dark:hover:border-primary-700'
                                     }`}>
                                     <div className="flex items-center justify-between mb-4">
                                         <div className="flex items-center gap-3">
@@ -283,13 +283,13 @@ export function TripSchedulerModal({ isOpen, onClose, bus, onSuccess }: TripSche
                                                     type="button"
                                                     onClick={() => handleRouteSelect(route)}
                                                     className={`w-full p-4 rounded-xl border-2 transition-all text-left ${selectedRoute?._id === route._id
-                                                        ? 'bg-primary-50 border-primary-500 ring-2 ring-primary-200'
-                                                        : 'bg-white border-neutral-200 hover:border-primary-300'
+                                                        ? 'bg-primary-50 dark:bg-primary-950/20 border-primary-500 dark:border-primary-900/60 ring-2 ring-primary-200 dark:ring-primary-900/40'
+                                                        : 'bg-white dark:bg-neutral-800 border-neutral-200 dark:border-neutral-700 hover:border-primary-300 dark:hover:border-primary-700'
                                                         }`}
                                                 >
                                                     <div className="flex items-center justify-between">
                                                         <div className="flex-1">
-                                                            <div className="font-bold text-neutral-900">{route.routeName}</div>
+                                                            <div className=\"font-bold text-neutral-900 dark:text-neutral-100\">{route.routeName}</div>
                                                             <div className="flex items-center gap-2 mt-1">
                                                                 <Badge variant="info" size="sm">{route.stops?.length || 0} stops</Badge>
                                                                 {route.defaultPrice && (
@@ -416,7 +416,7 @@ export function TripSchedulerModal({ isOpen, onClose, bus, onSuccess }: TripSche
                                                         <button
                                                             key={stop._id}
                                                             onClick={() => addStop(stop)}
-                                                            className="w-full text-left p-3 hover:bg-primary-50 rounded-lg text-sm font-bold text-neutral-700 flex items-center justify-between group"
+                                                            className=\"w-full text-left p-3 hover:bg-primary-50 dark:hover:bg-primary-900/30 rounded-lg text-sm font-bold text-neutral-700 dark:text-neutral-300 flex items-center justify-between group\"
                                                         >
                                                             {stop.name}
                                                             <svg className="w-4 h-4 text-primary-400 opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -434,7 +434,7 @@ export function TripSchedulerModal({ isOpen, onClose, bus, onSuccess }: TripSche
                                                     setSelectedStops(prev => [...prev, newStop]);
                                                     setNewStopSearch('');
                                                 }}
-                                                className="w-full text-left p-3 hover:bg-primary-50 rounded-lg text-sm font-bold text-primary-600 flex items-center gap-2 group"
+                                                className=\"w-full text-left p-3 hover:bg-primary-50 dark:hover:bg-primary-900/30 rounded-lg text-sm font-bold text-primary-600 dark:text-primary-400 flex items-center gap-2 group\"
                                             >
                                                 <div className="w-6 h-6 rounded-full bg-primary-100 flex items-center justify-center text-primary-600">
                                                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -465,7 +465,7 @@ export function TripSchedulerModal({ isOpen, onClose, bus, onSuccess }: TripSche
                     {/* Step 3: Pricing & Confirm */}
                     {step === 3 && (
                         <div className="space-y-6 animate-slide-in">
-                            <div className="glass-panel p-6 bg-primary-50/50 border-2 border-primary-100">
+                            <div className="glass-panel p-6 bg-primary-50/50 dark:bg-primary-950/20 border-2 border-primary-100 dark:border-primary-900/40">
                                 <label className="block text-xs font-black text-primary-600 mb-4 uppercase tracking-widest">
                                     Base Ticket Price ($)
                                 </label>

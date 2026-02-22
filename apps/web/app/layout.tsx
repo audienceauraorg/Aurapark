@@ -49,7 +49,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="bg-gradient-green-soft dark:bg-neutral-950 min-h-screen text-neutral-800 dark:text-neutral-100 selection:bg-primary-200 dark:selection:bg-purple-600 selection:text-neutral-900 dark:selection:text-white transition-colors duration-200">
+      <body className="bg-gradient-green-soft dark:bg-gradient-green-soft-dark min-h-screen text-neutral-800 dark:text-neutral-100 selection:bg-primary-200 dark:selection:bg-purple-600 selection:text-neutral-900 dark:selection:text-white transition-colors duration-200">
         <ThemeProvider>
           <ToastProvider>
             <AuthProvider>

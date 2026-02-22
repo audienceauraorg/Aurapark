@@ -203,7 +203,9 @@ const config: Config = {
             },
             backgroundImage: {
                 'gradient-green': 'linear-gradient(135deg, #F0FFF4 0%, #FFFFFF 100%)',
+                'gradient-green-dark': 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)',
                 'gradient-green-soft': 'linear-gradient(135deg, #C6F6D5 0%, #F0FFF4 50%, #FFFFFF 100%)',
+                'gradient-green-soft-dark': 'linear-gradient(135deg, #1E293B 0%, #0F172A 50%, #0a0f1a 100%)',
                 'mesh-green': 'radial-gradient(at 40% 20%, rgba(144, 238, 144, 0.3) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(255, 140, 0, 0.15) 0px, transparent 50%), radial-gradient(at 0% 50%, rgba(144, 238, 144, 0.2) 0px, transparent 50%)'
             }
         },

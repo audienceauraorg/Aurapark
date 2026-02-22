@@ -70,7 +70,7 @@ export default function PassengerFinancialPage() {
     }, [user]);
 
     return (
-        <div className="min-h-screen bg-mesh-green text-neutral-900">
+        <div className="min-h-screen bg-mesh-green text-neutral-900 dark:text-neutral-100">
             <Sidebar />
             <main className={`transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] min-h-screen pt-20 safe-bottom-nav ${isCollapsed ? 'lg:pl-20' : 'lg:pl-72'}`}>
                 <div className="max-w-[1400px] p-4 md:p-8 space-y-8">

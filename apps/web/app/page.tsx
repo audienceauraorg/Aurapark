@@ -13,7 +13,7 @@ export default function Home() {
   const { user } = useAuth();
 
   return (
-    <div className="min-h-screen bg-mesh-green dark:bg-neutral-950">
+    <div className="min-h-screen bg-mesh-green">
       <Sidebar />
       <main className={`transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] min-h-screen pt-16 sm:pt-20 safe-bottom-nav ${user ? (isCollapsed ? 'lg:pl-20' : 'lg:pl-72') : ''}`}>
 
